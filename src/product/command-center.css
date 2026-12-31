@@ -1,0 +1,199 @@
+/* Command-center presentation. Imported after styles.css; every rule is scoped to
+   .cf-command-center so other entry points (arsenal-preview.html) are unaffected. */
+
+.cf-command-center { --cf-bg:#0d151d; --cf-panel:rgba(16,25,35,.94); --cf-line:#2c3a47; --cf-text:#e7edf3; --cf-muted:#8898a6; --cf-sage:#8ec7d6; --cf-amber:#d9b374; --cf-red:#cf9080; background:#0a1118; }
+.cf-command-center .cf-panel { background:var(--cf-panel); border:1px solid #26333f; border-radius:5px; box-shadow:0 10px 30px #04080c40; }
+.cf-command-center .cf-header { background:#0f1923f2; border-bottom:1px solid #26333f; }
+.cf-command-center .cf-bottom-bar { background:#0f1923f7; border-top:1px solid #26333f; }
+.cf-command-center .cf-map-shade { background:linear-gradient(180deg,rgba(9,15,22,.4),transparent 22%,transparent 78%,rgba(9,15,22,.48)); box-shadow:inset 0 0 0 1px #cfe6f508; }
+.cf-command-center .cf-national-mark { background:#cdd8e0; color:#0f1923; }
+.cf-command-status { display:inline-flex; align-items:center; margin-right:12px; padding:4px 7px; border:1px solid #2f3d4a; border-radius:2px; font:500 9px 'JetBrains Mono',monospace; letter-spacing:.14em; color:#7d90a0; white-space:nowrap; }
+
+.cf-command-center .cf-intel-panel, .cf-command-center .cf-package-panel { padding:14px 15px; }
+.cf-command-center .cf-intel-panel .cf-panel-cap, .cf-command-center .cf-package-panel .cf-panel-cap { margin-bottom:8px; }
+.cf-command-center .cf-intel-panel > h3, .cf-command-center .cf-package-panel > h3 { font-size:13px; font-weight:500; color:#cfdae3; margin-bottom:10px; }
+.cf-command-center .cf-intel-slot .cf-site-supply { margin-top:14px; }
+
+.cf-command-center #cf-package-visual { height:auto; margin-top:0; border:0; border-radius:0; background:none; overflow:visible; }
+.cf-command-center #cf-package-visual > span { position:static; display:block; margin-top:7px; font:400 9px 'JetBrains Mono',monospace; letter-spacing:.06em; color:#8ea5b4; }
+.cf-package-photo { margin:0; }
+.cf-package-photo img { display:block; width:100%; height:auto; aspect-ratio:3/2; object-fit:contain; background:#0a121a; border:1px solid #26333f; border-radius:3px; }
+.cf-package-photo figcaption { margin-top:6px; font:400 9px 'JetBrains Mono',monospace; letter-spacing:.05em; color:#7f909d; }
+.cf-photo-credit { margin-top:5px; font-size:10px; color:#788895; }
+.cf-photo-credit summary { display:flex; align-items:center; min-height:28px; cursor:pointer; color:#8ea5b4; }
+.cf-photo-credit summary:focus-visible { outline:2px solid var(--cf-sage); outline-offset:2px; }
+.cf-photo-credit p { margin-top:6px; line-height:1.6; }
+.cf-photo-credit a { color:var(--cf-sage); }
+
+.cf-command-center .cf-command-timeline { display:none; }
+
+@media (min-width:761px) {
+  .cf-command-center .cf-header { height:64px; padding:0 20px; gap:24px; }
+  .cf-command-center .cf-game, .cf-command-center .cf-menu { top:64px; }
+  .cf-command-center .cf-brand { font-size:16px; }
+  .cf-command-center .cf-brand > .cf-icon { width:27px; height:27px; }
+  .cf-command-center .cf-resource strong { font-size:17px; }
+  .cf-command-center .cf-command-dock { left:16px; right:auto; top:16px; bottom:186px; width:256px; }
+  .cf-command-center .cf-intelligence-dock { left:auto; right:16px; top:16px; bottom:186px; width:318px; display:flex; flex-direction:column; gap:12px; overflow-y:auto; overscroll-behavior:contain; scrollbar-width:thin; scrollbar-color:#3d4c59 transparent; }
+  .cf-command-center .cf-intelligence-dock > section { flex:0 0 auto; }
+  .cf-command-center .cf-feed-panel { display:block; min-height:0; overflow:visible; }
+  .cf-command-center .cf-feed { overflow:visible; }
+  .cf-command-center .cf-bottom-bar { height:58px; padding:0 18px; gap:22px; }
+  .cf-command-center .cf-command-timeline { display:block; position:absolute; left:16px; right:16px; bottom:66px; height:112px; pointer-events:auto; }
+  .cf-command-center .cf-map-caption { left:288px; top:18px; bottom:auto; }
+  .cf-command-center .cf-map-tools { left:288px; right:auto; bottom:194px; }
+  .cf-command-center .cf-placement { bottom:194px; }
+  .cf-command-center .cf-threat { top:16px; }
+}
+
+@media (min-width:761px) and (max-width:1000px) {
+  .cf-command-center .cf-command-dock { left:12px; top:12px; bottom:186px; width:224px; }
+  .cf-command-center .cf-intelligence-dock { right:12px; top:12px; bottom:186px; width:262px; }
+  .cf-command-center .cf-command-timeline { left:12px; right:12px; bottom:66px; height:112px; }
+  .cf-command-center .cf-map-caption { left:248px; top:14px; bottom:auto; }
+  .cf-command-center .cf-map-tools { left:248px; right:auto; bottom:194px; }
+  .cf-command-center .cf-placement { bottom:194px; }
+}
+
+@media (min-width:1600px) {
+  .cf-command-center .cf-command-dock { width:300px; }
+  .cf-command-center .cf-map-caption { left:332px; }
+  .cf-command-center .cf-map-tools { left:332px; }
+}
+
+/* Short desktop (e.g. 1280x568): shrink secondary padding only. The rail keeps its full
+   112px because a 58px row plus head and scrollbar cannot survive a shorter host. */
+@media (min-width:761px) and (max-height:700px) {
+  .cf-command-center .cf-console-heading { padding:11px 15px 10px; }
+  .cf-command-center .cf-intel-panel, .cf-command-center .cf-package-panel { padding:11px 13px; }
+  .cf-command-center .cf-objective-panel { padding:13px 14px; }
+}
+
+/* The status chip costs a fixed 150px the narrow header cannot spare. */
+@media (max-width:1100px) {
+  .cf-command-status { display:none; }
+}
+
+@media (max-width:760px) {
+  .cf-command-center .cf-command-dock { left:auto; right:12px; top:12px; bottom:88px; width:258px; }
+  .cf-command-center .cf-bottom-bar { height:76px; }
+  .cf-command-center #cf-package-visual { margin-top:12px; }
+}
+
+@media (max-width:500px) {
+  .cf-command-center .cf-command-dock { left:12px; right:12px; top:auto; bottom:116px; width:auto; height:39vh; max-height:370px; }
+  .cf-command-center.is-console-collapsed .cf-command-dock { height:33px; }
+  .cf-command-center .cf-bottom-bar { height:104px; }
+}
+
+/* Keep the operational map dominant. Secondary explanations are available through
+   stable native disclosures; selection, order consequences and affordability stay visible. */
+.cf-command-center { --cf-sage:#aac1b4; --cf-line:#33413f; }
+.cf-command-center .cf-panel { border-color:#899b951f; box-shadow:none; border-radius:3px; background:rgba(16,25,29,.96); }
+.cf-command-center .cf-command-status { display:none; }
+.cf-command-center .cf-brand small { display:none; }
+.cf-command-center .cf-console-heading { padding:12px 15px; }
+.cf-command-center .cf-console-heading h2 { font-size:14px; margin:0; font-weight:500; }
+.cf-command-center .cf-console-heading > .cf-icon { display:none; }
+.cf-command-center .cf-tabs { border-top:0; border-bottom-color:#899b952b; }
+.cf-command-center .cf-tabs .cf-tab { padding:10px 3px; font-size:11px; }
+.cf-command-center .cf-console-scroll { padding:13px 15px; }
+.cf-command-center .cf-field { margin-top:13px; }
+.cf-command-center .cf-field:first-child { margin-top:0; }
+.cf-command-center .cf-field label { margin-bottom:6px; }
+.cf-command-center .cf-field-heading > span { font-size:10px; }
+.cf-command-center .cf-weapon-stats { gap:4px 9px; }
+.cf-command-center .cf-weapon-stats > span:last-child { display:none; }
+.cf-command-center .cf-batch-quote { grid-template-columns:1fr auto; align-items:baseline; gap:4px 8px; padding:9px 0; border:0; border-top:1px solid #899b9523; border-bottom:1px solid #899b9523; border-radius:0; background:none; margin:13px 0; }
+.cf-command-center .cf-batch-quote > strong { font-size:13px; }
+.cf-command-center .cf-batch-quote > span:not(.cf-eyebrow), .cf-command-center .cf-batch-quote > details { grid-column:1/-1; }
+.cf-command-center .cf-batch-quote summary { font-size:10px; color:#899e94; min-height:22px; }
+.cf-command-center .cf-batch-quote details small { display:block; font-size:10px; line-height:1.5; margin-top:5px; color:#a1b199; }
+.cf-command-center .cf-target-effect { padding:9px 10px; margin:11px 0; background:#b59c7009; border-left-color:#aa956c; }
+.cf-command-center .cf-target-effect > div { font-size:11px; }
+.cf-command-center .cf-target-effect p { line-height:1.5; margin-top:6px; }
+.cf-command-center .cf-target-effect summary { font-size:10px; min-height:25px; color:#9ba79d; margin-top:4px; }
+.cf-command-center .cf-order-preview { margin:12px 0; padding:0; border:0; background:none; }
+.cf-command-center .cf-order-preview > div { padding:4px 0; margin:0; }
+.cf-command-center .cf-launch { font-size:12px; min-height:41px; padding:10px 13px; }
+.cf-command-center .cf-launch-reason { margin:6px 0; }
+.cf-command-center .cf-flight-info { margin:7px 0; }
+.cf-command-center .cf-flight-info summary { min-height:30px; align-items:center; font-size:11px; }
+.cf-command-center .cf-flight-info summary span { max-width:110px; }
+.cf-command-center .cf-designer-link { margin-top:0; padding:10px 0 !important; border:0 !important; }
+.cf-command-center details > summary { cursor:pointer; }
+.cf-command-center details > summary:focus-visible { outline:2px solid var(--cf-sage); outline-offset:3px; }
+.cf-command-center .cf-known-targets { padding-top:7px; border-top:1px solid #899b9523; }
+.cf-command-center .cf-known-targets > summary { font-size:11px; padding:8px 0; }
+.cf-command-center .cf-known-targets > summary > span { float:right; font-size:10px; color:var(--cf-muted); }
+.cf-command-center .cf-intelligence-dock { gap:0; background:rgba(16,25,29,.94); border:1px solid #899b951f; border-radius:3px; }
+.cf-command-center .cf-intelligence-dock > .cf-panel { background:none; border:0; border-radius:0; padding:15px; }
+.cf-command-center .cf-intelligence-dock > .cf-panel + .cf-panel { border-top:1px solid #899b9523; }
+.cf-command-center .cf-target-heading .cf-eyebrow { font-size:8px; letter-spacing:.07em; }
+.cf-command-center .cf-target-kind { border:0; padding:0; font-size:9px; }
+.cf-command-center .cf-target-title { margin:12px 0; }
+.cf-command-center .cf-target-title h3 { font-size:16px; }
+.cf-command-center .cf-target-title > .cf-icon { width:22px; height:22px; }
+.cf-command-center .cf-objective-panel .cf-panel-cap { margin-bottom:7px; }
+.cf-command-center .cf-objective-panel .cf-eyebrow { font-size:8px; letter-spacing:.07em; }
+.cf-command-center .cf-objective-panel h2 { font-size:15px; line-height:1.35; margin-bottom:6px; }
+.cf-command-center .cf-objective-panel > p { font-size:11px; line-height:1.55; }
+.cf-command-center .cf-objective-panel > .cf-progress { margin:12px 0 7px; height:2px; }
+.cf-command-center .cf-mission-details > summary, .cf-command-center .cf-feed-history > summary { font-size:11px; color:#a9b8b1; padding:6px 0; }
+.cf-command-center #cf-priority-count { float:right; font:400 10px 'JetBrains Mono',monospace; color:var(--cf-muted); }
+.cf-command-center .cf-checklist { gap:9px; margin-top:10px; }
+.cf-command-center .cf-checklist > div { font-size:11px; }
+.cf-command-center .cf-package-panel > summary { font-size:11px; color:#bbc8c2; }
+.cf-command-center .cf-package-name { display:block; font-size:10px; color:var(--cf-muted); margin-top:4px; padding-left:14px; }
+.cf-command-center .cf-package-slot { margin-top:12px; }
+.cf-command-center .cf-mobile-reference { display:none; }
+.cf-command-center .cf-package-photo img { border:0; background:#111a1d; }
+.cf-command-center .cf-latest-notice { font-size:11px; line-height:1.6; color:#bac4c0; margin-bottom:4px; }
+.cf-command-center .cf-feed-item { gap:8px; padding:8px 0; border-top:1px solid #899b9519; }
+.cf-command-center .cf-feed-item p { font-size:11px; }
+.cf-command-center .cf-map-caption .cf-eyebrow { display:none; }
+.cf-command-center .cf-visual-legend { display:none; }
+.cf-command-center .cf-timeline-shell { background:rgba(16,25,29,.96); box-shadow:none; border-color:#899b9523; border-radius:3px; }
+.cf-command-center .cf-timeline-eyebrow { color:#adbdb5; letter-spacing:.02em; font-weight:500; text-transform:none; font-size:11px; }
+.cf-command-center .cf-timeline-status, .cf-command-center .cf-timeline-shell[data-state="building"] .cf-timeline-status { color:#a8bab1; font-size:11px; }
+.cf-command-center .cf-timeline-queue, .cf-command-center .cf-timeline-expand { color:#a7bdb1; background:none; border:1px solid #81978b40; border-radius:3px; padding:3px 9px; font-size:11px; font-weight:400; }
+.cf-command-center .cf-timeline-queue:hover, .cf-command-center .cf-timeline-expand:hover { color:#d5e0d9; background:#9fbba512; border-color:#8aa39380; }
+.cf-command-center .cf-timeline-row { background:#82978807; border-color:#81978b27; border-left-color:#617269; }
+.cf-command-center .cf-timeline-row[data-state="building"] { background:#82978810; border-left-color:#a9c5b3; }
+.cf-command-center .cf-timeline-row[data-state="building"] .cf-timeline-art { color:#b1cbbb; background:none; }
+.cf-command-center .cf-timeline-track > i { background:#a9c5b3; }
+.cf-command-center .cf-command-timeline.is-collapsed .cf-timeline-rail, .cf-command-center .cf-command-timeline.is-collapsed .cf-timeline-idle { display:none; }
+.cf-command-center .cf-command-timeline.is-collapsed .cf-timeline-shell { justify-content:center; }
+.cf-command-center .cf-audio-settings { border-top:1px solid #899b9530; margin:20px 0 14px; padding-top:12px; font-size:12px; }
+.cf-command-center .cf-audio-settings summary { padding:5px 0; color:#bfcdc5; }
+.cf-command-center .cf-audio-settings label { display:flex; align-items:center; gap:10px; margin:12px 0; }
+.cf-command-center .cf-music-level input { max-width:190px; flex:1; }
+.cf-command-center .cf-audio-settings p { margin:8px 0; font-size:11px; color:#94a69c; }
+.cf-command-center .cf-audio-settings a { color:var(--cf-sage); }
+
+@media (min-width:761px) {
+  .cf-command-center { --cf-production-height:42px; }
+  .cf-command-center.cf-production-expanded { --cf-production-height:112px; }
+  .cf-command-center .cf-header { height:56px; padding:0 16px; }
+  .cf-command-center .cf-game, .cf-command-center .cf-menu { top:56px; }
+  .cf-command-center .cf-command-dock { left:12px; top:12px; width:256px; bottom:calc(74px + var(--cf-production-height)); }
+  .cf-command-center .cf-intelligence-dock { right:12px; top:12px; width:288px; bottom:auto; max-height:calc(100% - 86px - var(--cf-production-height)); }
+  .cf-command-center .cf-command-timeline { left:12px; right:12px; bottom:64px; height:var(--cf-production-height); }
+  .cf-command-center .cf-map-caption { left:284px; top:14px; }
+  .cf-command-center .cf-map-tools { left:284px; bottom:calc(82px + var(--cf-production-height)); }
+  .cf-command-center .cf-placement { bottom:calc(82px + var(--cf-production-height)); }
+  .cf-command-center .cf-intelligence-dock > .cf-panel { flex:0 0 auto; }
+}
+@media (min-width:761px) and (max-width:1100px) {
+  .cf-command-center .cf-command-dock { width:236px; }
+  .cf-command-center .cf-intelligence-dock { width:252px; }
+  .cf-command-center .cf-map-caption, .cf-command-center .cf-map-tools { left:264px; }
+  .cf-command-center .cf-timeline-eyebrow { display:none; }
+}
+@media (max-width:760px) {
+  .cf-command-center .cf-intelligence-dock { display:none; }
+  .cf-command-center .cf-known-targets > summary { min-height:36px; }
+  .cf-command-center .cf-audio-settings label { min-height:32px; }
+  .cf-command-center .cf-mobile-reference { display:block; margin:10px 0; }
+  .cf-command-center .cf-mobile-reference > summary { min-height:30px; padding:6px 0; font-size:11px; color:#acbfb2; }
+}

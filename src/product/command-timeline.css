@@ -1,0 +1,202 @@
+/* Internals of the command-center production rail. Host placement is owned by the shell. */
+.cf-command-timeline [hidden] { display: none !important; }
+.cf-command-timeline *, .cf-command-timeline *::before, .cf-command-timeline *::after { box-sizing: border-box; }
+
+.cf-command-timeline .cf-timeline-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  height: 100%;
+  min-width: 0;
+  padding: 8px 10px;
+  border: 1px solid rgba(148, 163, 184, .16);
+  border-radius: 5px;
+  background: linear-gradient(180deg, rgba(10, 15, 24, .94), rgba(6, 10, 17, .94));
+  box-shadow: 0 12px 34px rgba(0, 0, 0, .45), inset 0 1px 0 rgba(226, 232, 240, .05);
+  color: #e2e8f0;
+}
+
+.cf-command-timeline .cf-timeline-head {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+.cf-command-timeline .cf-timeline-eyebrow {
+  flex: none;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: #cbd5f5;
+}
+.cf-command-timeline .cf-timeline-status {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 11.5px;
+  color: #94a3b8;
+  font-variant-numeric: tabular-nums;
+}
+.cf-command-timeline .cf-timeline-shell[data-state="building"] .cf-timeline-status { color: #a5f3fc; }
+.cf-command-timeline .cf-timeline-shell[data-state="pending"] .cf-timeline-status,
+.cf-command-timeline .cf-timeline-shell[data-state="paused"] .cf-timeline-status { color: #fcd34d; }
+
+.cf-command-timeline .cf-timeline-queue {
+  flex: none;
+  font: inherit;
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 1.4;
+  padding: 3px 10px;
+  color: #67e8f9;
+  background: rgba(34, 211, 238, .10);
+  border: 1px solid rgba(34, 211, 238, .34);
+  border-radius: 3px;
+  cursor: pointer;
+  transition: background .15s ease, border-color .15s ease, color .15s ease;
+}
+.cf-command-timeline .cf-timeline-queue:hover { background: rgba(34, 211, 238, .18); border-color: rgba(34, 211, 238, .55); color: #cffafe; }
+.cf-command-timeline .cf-timeline-queue:focus-visible { outline: 2px solid #67e8f9; outline-offset: 2px; }
+
+.cf-command-timeline .cf-timeline-idle {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 0 4px;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.cf-command-timeline .cf-timeline-rail {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+  min-height: 66px;
+  margin: 0;
+  padding: 0 2px;
+  list-style: none;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  touch-action: pan-x;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(148, 163, 184, .4) transparent;
+}
+.cf-command-timeline .cf-timeline-rail::-webkit-scrollbar { height: 6px; }
+.cf-command-timeline .cf-timeline-rail::-webkit-scrollbar-track { background: transparent; }
+.cf-command-timeline .cf-timeline-rail::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, .35); border-radius: 999px; }
+.cf-command-timeline .cf-timeline-rail:focus-visible { outline: 2px solid #67e8f9; outline-offset: 2px; border-radius: 3px; }
+
+.cf-command-timeline .cf-timeline-row {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 234px;
+  min-height: 58px;
+  padding: 6px 8px;
+  border: 1px solid rgba(148, 163, 184, .18);
+  border-left: 3px solid #475569;
+  border-radius: 4px;
+  background: rgba(15, 23, 42, .72);
+  transition: border-color .15s ease, background .15s ease;
+}
+.cf-command-timeline .cf-timeline-row[data-state="building"] { border-left-color: #22d3ee; background: rgba(8, 47, 61, .5); }
+.cf-command-timeline .cf-timeline-row[data-state="pending"],
+.cf-command-timeline .cf-timeline-row[data-state="paused"] { border-left-color: #f59e0b; background: rgba(60, 41, 8, .42); }
+.cf-command-timeline .cf-timeline-row[data-state="waiting"] { opacity: .82; }
+
+.cf-command-timeline .cf-timeline-art {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 3px;
+  background: rgba(148, 163, 184, .10);
+  color: #94a3b8;
+}
+.cf-command-timeline .cf-timeline-row[data-state="building"] .cf-timeline-art { color: #67e8f9; background: rgba(34, 211, 238, .12); }
+.cf-command-timeline .cf-timeline-row[data-state="pending"] .cf-timeline-art,
+.cf-command-timeline .cf-timeline-row[data-state="paused"] .cf-timeline-art { color: #fbbf24; background: rgba(251, 191, 36, .12); }
+.cf-command-timeline .cf-installation-art { display: block; width: 20px; height: 20px; }
+
+.cf-command-timeline .cf-timeline-copy {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.cf-command-timeline .cf-timeline-copy strong {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #f1f5f9;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.cf-command-timeline .cf-timeline-meta {
+  font-size: 11px;
+  color: #94a3b8;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.cf-command-timeline .cf-timeline-row[data-state="pending"] .cf-timeline-meta,
+.cf-command-timeline .cf-timeline-row[data-state="paused"] .cf-timeline-meta { color: #fcd34d; }
+
+.cf-command-timeline .cf-timeline-track {
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(148, 163, 184, .18);
+  overflow: hidden;
+}
+.cf-command-timeline .cf-timeline-track > i {
+  display: block;
+  width: 0;
+  height: 100%;
+  border-radius: inherit;
+  background: #22d3ee;
+  transition: width .2s linear;
+}
+.cf-command-timeline .cf-timeline-row[data-state="pending"] .cf-timeline-track > i,
+.cf-command-timeline .cf-timeline-row[data-state="paused"] .cf-timeline-track > i { background: #f59e0b; }
+.cf-command-timeline .cf-timeline-row[data-state="waiting"] .cf-timeline-track > i { background: #64748b; }
+
+.cf-command-timeline .cf-timeline-eta {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 2px;
+  min-width: 54px;
+  text-align: right;
+}
+.cf-command-timeline .cf-timeline-eta small {
+  font-size: 11px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: #94a3b8;
+}
+.cf-command-timeline .cf-timeline-eta b {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #e2e8f0;
+  font-variant-numeric: tabular-nums;
+}
+.cf-command-timeline .cf-timeline-row[data-state="pending"] .cf-timeline-eta small,
+.cf-command-timeline .cf-timeline-row[data-state="paused"] .cf-timeline-eta small { color: #fbbf24; }
+
+@media (prefers-reduced-motion: reduce) {
+  .cf-command-timeline .cf-timeline-shell *,
+  .cf-command-timeline .cf-timeline-shell { transition: none !important; }
+  .cf-command-timeline .cf-timeline-rail { scroll-behavior: auto; }
+}

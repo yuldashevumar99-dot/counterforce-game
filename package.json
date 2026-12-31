@@ -1,0 +1,40 @@
+{
+  "name": "counterforce",
+  "version": "0.2.0",
+  "private": true,
+  "description": "A strategy game where you lose because you run out of interceptors",
+  "homepage": "https://yuldashevumar99-dot.github.io/counterforce-game/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yuldashevumar99-dot/counterforce-game.git"
+  },
+  "author": "Umar Yuldoshev",
+  "type": "module",
+  "engines": {
+    "node": ">=22.22"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@babylonjs/core": "^9.25.0",
+    "@babylonjs/loaders": "^9.25.0",
+    "@fontsource/ibm-plex-sans": "^5.2.5",
+    "@fontsource/jetbrains-mono": "^5.2.5",
+    "lucide": "^0.468.0",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.18.13",
+    "@types/topojson-client": "^3.1.5",
+    "jsdom": "^31.3.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.12",
+    "vitest": "^5.1.2",
+    "vitest-canvas-mock": "^1.2.0"
+  }
+}

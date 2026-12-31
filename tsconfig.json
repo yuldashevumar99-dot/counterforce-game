@@ -1,0 +1,34 @@
+{
+  // STANDARDS.md §2 verbatim, plus the four keys a compiler needs to be pointed at anything at all
+  // (`lib`, `types`, `include`, `exclude`). Nothing here is relaxed: `noUncheckedIndexedAccess` is
+  // deliberate and typed-array indexing is everywhere in this codebase.
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitReturns": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "forceConsistentCasingInFileNames": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "paths": { "@/*": ["./src/*"] },
+
+    // `src/render` and `src/ui` draw to a canvas, so DOM is in scope for the project as a whole.
+    // `src/sim` is kept off it by the `no-restricted-globals` block in eslint.config.js, not by
+    // withholding the lib — a headless-only lib would also break the renderer jobs.
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    // `node` is here for two things only: the `fileURLToPath` in vite.config.ts that makes the `@`
+    // alias above an absolute path on Windows, and the `node:fs` walk in tests/sim-purity.test.ts.
+    // Nothing under src/sim may reach for it — eslint.config.js blocks that path group.
+    "types": ["node", "vite/client", "vitest/globals"]
+  },
+  "include": ["src", "tests", "vite.config.ts"],
+  "exclude": ["node_modules", "dist", "coverage"]
+}

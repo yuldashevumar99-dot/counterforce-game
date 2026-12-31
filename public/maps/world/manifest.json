@@ -1,0 +1,1247 @@
+{
+  "width": 2048,
+  "height": 1024,
+  "landCells": 694220,
+  "oceanComponents": 24,
+  "nations": [
+    {
+      "id": 0,
+      "name": "Afghanistan",
+      "iso": "AFG",
+      "cells": 2067,
+      "spawnCell": 654711
+    },
+    {
+      "id": 1,
+      "name": "Angola",
+      "iso": "AGO",
+      "cells": 3362,
+      "spawnCell": 1191011
+    },
+    {
+      "id": 2,
+      "name": "Albania",
+      "iso": "ALB",
+      "cells": 107,
+      "spawnCell": 570482
+    },
+    {
+      "id": 3,
+      "name": "United Arab Emirates",
+      "iso": "ARE",
+      "cells": 225,
+      "spawnCell": 771380
+    },
+    {
+      "id": 4,
+      "name": "Argentina",
+      "iso": "ARG",
+      "cells": 9011,
+      "spawnCell": 1460877
+    },
+    {
+      "id": 5,
+      "name": "Armenia",
+      "iso": "ARM",
+      "cells": 97,
+      "spawnCell": 580864
+    },
+    {
+      "id": 6,
+      "name": "Antarctica",
+      "iso": "ATA",
+      "cells": 195031,
+      "spawnCell": 1979144
+    },
+    {
+      "id": 7,
+      "name": "Fr. S. Antarctic Lands",
+      "iso": "ATF",
+      "cells": 45,
+      "spawnCell": 1623435
+    },
+    {
+      "id": 8,
+      "name": "Australia",
+      "iso": "AUS",
+      "cells": 22507,
+      "spawnCell": 1349373
+    },
+    {
+      "id": 9,
+      "name": "Austria",
+      "iso": "AUT",
+      "cells": 330,
+      "spawnCell": 494672
+    },
+    {
+      "id": 10,
+      "name": "Azerbaijan",
+      "iso": "AZE",
+      "cells": 314,
+      "spawnCell": 580878
+    },
+    {
+      "id": 11,
+      "name": "Burundi",
+      "iso": "BDI",
+      "cells": 67,
+      "spawnCell": 1088682
+    },
+    {
+      "id": 12,
+      "name": "Belgium",
+      "iso": "BEL",
+      "cells": 125,
+      "spawnCell": 457754
+    },
+    {
+      "id": 13,
+      "name": "Benin",
+      "iso": "BEN",
+      "cells": 318,
+      "spawnCell": 936973
+    },
+    {
+      "id": 14,
+      "name": "Burkina Faso",
+      "iso": "BFA",
+      "cells": 731,
+      "spawnCell": 904181
+    },
+    {
+      "id": 15,
+      "name": "Bangladesh",
+      "iso": "BGD",
+      "cells": 380,
+      "spawnCell": 771585
+    },
+    {
+      "id": 16,
+      "name": "Bulgaria",
+      "iso": "BGR",
+      "cells": 398,
+      "spawnCell": 550031
+    },
+    {
+      "id": 17,
+      "name": "Bahamas",
+      "iso": "BHS",
+      "cells": 0,
+      "spawnCell": -1
+    },
+    {
+      "id": 18,
+      "name": "Bosnia and Herz.",
+      "iso": "BIH",
+      "cells": 180,
+      "spawnCell": 533605
+    },
+    {
+      "id": 19,
+      "name": "Belarus",
+      "iso": "BLR",
+      "cells": 926,
+      "spawnCell": 425119
+    },
+    {
+      "id": 20,
+      "name": "Belize",
+      "iso": "BLZ",
+      "cells": 60,
+      "spawnCell": 848391
+    },
+    {
+      "id": 21,
+      "name": "Bolivia",
+      "iso": "BOL",
+      "cells": 2969,
+      "spawnCell": 1243792
+    },
+    {
+      "id": 22,
+      "name": "Brazil",
+      "iso": "BRA",
+      "cells": 22994,
+      "spawnCell": 1174226
+    },
+    {
+      "id": 23,
+      "name": "Brunei",
+      "iso": "BRN",
+      "cells": 27,
+      "spawnCell": 994957
+    },
+    {
+      "id": 24,
+      "name": "Bhutan",
+      "iso": "BTN",
+      "cells": 118,
+      "spawnCell": 728578
+    },
+    {
+      "id": 25,
+      "name": "Botswana",
+      "iso": "BWA",
+      "cells": 1679,
+      "spawnCell": 1305735
+    },
+    {
+      "id": 26,
+      "name": "Central African Rep.",
+      "iso": "CAF",
+      "cells": 1642,
+      "spawnCell": 971891
+    },
+    {
+      "id": 27,
+      "name": "Canada",
+      "iso": "CAN",
+      "cells": 55094,
+      "spawnCell": 330193
+    },
+    {
+      "id": 28,
+      "name": "Switzerland",
+      "iso": "CHE",
+      "cells": 177,
+      "spawnCell": 502830
+    },
+    {
+      "id": 29,
+      "name": "Chile",
+      "iso": "CHL",
+      "cells": 2827,
+      "spawnCell": 1503848
+    },
+    {
+      "id": 30,
+      "name": "China",
+      "iso": "CHN",
+      "cells": 30891,
+      "spawnCell": 624206
+    },
+    {
+      "id": 31,
+      "name": "Côte d'Ivoire",
+      "iso": "CIV",
+      "cells": 878,
+      "spawnCell": 961504
+    },
+    {
+      "id": 32,
+      "name": "Cameroon",
+      "iso": "CMR",
+      "cells": 1218,
+      "spawnCell": 982087
+    },
+    {
+      "id": 33,
+      "name": "Dem. Rep. Congo",
+      "iso": "COD",
+      "cells": 6120,
+      "spawnCell": 1082502
+    },
+    {
+      "id": 34,
+      "name": "Congo",
+      "iso": "COG",
+      "cells": 895,
+      "spawnCell": 1057878
+    },
+    {
+      "id": 35,
+      "name": "Colombia",
+      "iso": "COL",
+      "cells": 3034,
+      "spawnCell": 1002080
+    },
+    {
+      "id": 36,
+      "name": "Costa Rica",
+      "iso": "CRI",
+      "cells": 145,
+      "spawnCell": 932385
+    },
+    {
+      "id": 37,
+      "name": "Cuba",
+      "iso": "CUB",
+      "cells": 329,
+      "spawnCell": 795198
+    },
+    {
+      "id": 38,
+      "name": "Cyprus",
+      "iso": "CYP",
+      "cells": 20,
+      "spawnCell": 642235
+    },
+    {
+      "id": 39,
+      "name": "Czechia",
+      "iso": "CZE",
+      "cells": 329,
+      "spawnCell": 468055
+    },
+    {
+      "id": 40,
+      "name": "Germany",
+      "iso": "DEU",
+      "cells": 1481,
+      "spawnCell": 453690
+    },
+    {
+      "id": 41,
+      "name": "Djibouti",
+      "iso": "DJI",
+      "cells": 58,
+      "spawnCell": 910577
+    },
+    {
+      "id": 42,
+      "name": "Denmark",
+      "iso": "DNK",
+      "cells": 200,
+      "spawnCell": 396344
+    },
+    {
+      "id": 43,
+      "name": "Dominican Rep.",
+      "iso": "DOM",
+      "cells": 135,
+      "spawnCell": 828015
+    },
+    {
+      "id": 44,
+      "name": "Algeria",
+      "iso": "DZA",
+      "cells": 6907,
+      "spawnCell": 719886
+    },
+    {
+      "id": 45,
+      "name": "Ecuador",
+      "iso": "ECU",
+      "cells": 662,
+      "spawnCell": 1065538
+    },
+    {
+      "id": 46,
+      "name": "Egypt",
+      "iso": "EGY",
+      "cells": 2941,
+      "spawnCell": 740521
+    },
+    {
+      "id": 47,
+      "name": "Eritrea",
+      "iso": "ERI",
+      "cells": 322,
+      "spawnCell": 869596
+    },
+    {
+      "id": 48,
+      "name": "W. Sahara",
+      "iso": "ESH",
+      "cells": 291,
+      "spawnCell": 764858
+    },
+    {
+      "id": 49,
+      "name": "Spain",
+      "iso": "ESP",
+      "cells": 1716,
+      "spawnCell": 578539
+    },
+    {
+      "id": 50,
+      "name": "Estonia",
+      "iso": "EST",
+      "cells": 222,
+      "spawnCell": 365714
+    },
+    {
+      "id": 51,
+      "name": "Ethiopia",
+      "iso": "ETH",
+      "cells": 3021,
+      "spawnCell": 947425
+    },
+    {
+      "id": 52,
+      "name": "Finland",
+      "iso": "FIN",
+      "cells": 2064,
+      "spawnCell": 296085
+    },
+    {
+      "id": 53,
+      "name": "Fiji",
+      "iso": "FJI",
+      "cells": 33,
+      "spawnCell": 1257460
+    },
+    {
+      "id": 54,
+      "name": "Falkland Is.",
+      "iso": "FLK",
+      "cells": 68,
+      "spawnCell": 1651373
+    },
+    {
+      "id": 55,
+      "name": "France",
+      "iso": "FRA",
+      "cells": 2351,
+      "spawnCell": 543734
+    },
+    {
+      "id": 56,
+      "name": "Gabon",
+      "iso": "GAB",
+      "cells": 710,
+      "spawnCell": 1055810
+    },
+    {
+      "id": 57,
+      "name": "United Kingdom",
+      "iso": "GBR",
+      "cells": 1095,
+      "spawnCell": 420847
+    },
+    {
+      "id": 58,
+      "name": "Georgia",
+      "iso": "GEO",
+      "cells": 244,
+      "spawnCell": 558327
+    },
+    {
+      "id": 59,
+      "name": "Ghana",
+      "iso": "GHA",
+      "cells": 646,
+      "spawnCell": 955384
+    },
+    {
+      "id": 60,
+      "name": "Guinea",
+      "iso": "GIN",
+      "cells": 642,
+      "spawnCell": 926656
+    },
+    {
+      "id": 61,
+      "name": "Gambia",
+      "iso": "GMB",
+      "cells": 34,
+      "spawnCell": 891816
+    },
+    {
+      "id": 62,
+      "name": "Guinea-Bissau",
+      "iso": "GNB",
+      "cells": 99,
+      "spawnCell": 908202
+    },
+    {
+      "id": 63,
+      "name": "Eq. Guinea",
+      "iso": "GNQ",
+      "cells": 71,
+      "spawnCell": 1029178
+    },
+    {
+      "id": 64,
+      "name": "Greece",
+      "iso": "GRC",
+      "cells": 414,
+      "spawnCell": 590976
+    },
+    {
+      "id": 65,
+      "name": "Greenland",
+      "iso": "GRL",
+      "cells": 21932,
+      "spawnCell": 176915
+    },
+    {
+      "id": 66,
+      "name": "Guatemala",
+      "iso": "GTM",
+      "cells": 295,
+      "spawnCell": 864765
+    },
+    {
+      "id": 67,
+      "name": "Guyana",
+      "iso": "GUY",
+      "cells": 552,
+      "spawnCell": 991920
+    },
+    {
+      "id": 68,
+      "name": "Honduras",
+      "iso": "HND",
+      "cells": 312,
+      "spawnCell": 875027
+    },
+    {
+      "id": 69,
+      "name": "Croatia",
+      "iso": "HRV",
+      "cells": 215,
+      "spawnCell": 521310
+    },
+    {
+      "id": 70,
+      "name": "Haiti",
+      "iso": "HTI",
+      "cells": 78,
+      "spawnCell": 828003
+    },
+    {
+      "id": 71,
+      "name": "Hungary",
+      "iso": "HUN",
+      "cells": 351,
+      "spawnCell": 498798
+    },
+    {
+      "id": 72,
+      "name": "Indonesia",
+      "iso": "IDN",
+      "cells": 4729,
+      "spawnCell": 1074838
+    },
+    {
+      "id": 73,
+      "name": "India",
+      "iso": "IND",
+      "cells": 9000,
+      "spawnCell": 781764
+    },
+    {
+      "id": 74,
+      "name": "Ireland",
+      "iso": "IRL",
+      "cells": 257,
+      "spawnCell": 429010
+    },
+    {
+      "id": 75,
+      "name": "Iran",
+      "iso": "IRN",
+      "cells": 5032,
+      "spawnCell": 668980
+    },
+    {
+      "id": 76,
+      "name": "Iraq",
+      "iso": "IRQ",
+      "cells": 1364,
+      "spawnCell": 664824
+    },
+    {
+      "id": 77,
+      "name": "Iceland",
+      "iso": "ISL",
+      "cells": 662,
+      "spawnCell": 289685
+    },
+    {
+      "id": 78,
+      "name": "Israel",
+      "iso": "ISR",
+      "cells": 69,
+      "spawnCell": 683207
+    },
+    {
+      "id": 79,
+      "name": "Italy",
+      "iso": "ITA",
+      "cells": 1123,
+      "spawnCell": 549957
+    },
+    {
+      "id": 80,
+      "name": "Jamaica",
+      "iso": "JAM",
+      "cells": 32,
+      "spawnCell": 836168
+    },
+    {
+      "id": 81,
+      "name": "Jordan",
+      "iso": "JOR",
+      "cells": 272,
+      "spawnCell": 685265
+    },
+    {
+      "id": 82,
+      "name": "Japan",
+      "iso": "JPN",
+      "cells": 1338,
+      "spawnCell": 614162
+    },
+    {
+      "id": 83,
+      "name": "Kazakhstan",
+      "iso": "KAZ",
+      "cells": 10693,
+      "spawnCell": 486782
+    },
+    {
+      "id": 84,
+      "name": "Kenya",
+      "iso": "KEN",
+      "cells": 1548,
+      "spawnCell": 1041623
+    },
+    {
+      "id": 85,
+      "name": "Kyrgyzstan",
+      "iso": "KGZ",
+      "cells": 681,
+      "spawnCell": 564648
+    },
+    {
+      "id": 86,
+      "name": "Cambodia",
+      "iso": "KHM",
+      "cells": 494,
+      "spawnCell": 900692
+    },
+    {
+      "id": 87,
+      "name": "South Korea",
+      "iso": "KOR",
+      "cells": 322,
+      "spawnCell": 624343
+    },
+    {
+      "id": 88,
+      "name": "Kuwait",
+      "iso": "KWT",
+      "cells": 54,
+      "spawnCell": 707854
+    },
+    {
+      "id": 89,
+      "name": "Laos",
+      "iso": "LAO",
+      "cells": 628,
+      "spawnCell": 835150
+    },
+    {
+      "id": 90,
+      "name": "Lebanon",
+      "iso": "LBN",
+      "cells": 33,
+      "spawnCell": 654539
+    },
+    {
+      "id": 91,
+      "name": "Liberia",
+      "iso": "LBR",
+      "cells": 262,
+      "spawnCell": 973770
+    },
+    {
+      "id": 92,
+      "name": "Libya",
+      "iso": "LBY",
+      "cells": 4810,
+      "spawnCell": 734310
+    },
+    {
+      "id": 93,
+      "name": "Sri Lanka",
+      "iso": "LKA",
+      "cells": 173,
+      "spawnCell": 959946
+    },
+    {
+      "id": 94,
+      "name": "Lesotho",
+      "iso": "LSO",
+      "cells": 84,
+      "spawnCell": 1393824
+    },
+    {
+      "id": 95,
+      "name": "Lithuania",
+      "iso": "LTU",
+      "cells": 286,
+      "spawnCell": 404615
+    },
+    {
+      "id": 96,
+      "name": "Luxembourg",
+      "iso": "LUX",
+      "cells": 9,
+      "spawnCell": 470049
+    },
+    {
+      "id": 97,
+      "name": "Latvia",
+      "iso": "LVA",
+      "cells": 304,
+      "spawnCell": 386189
+    },
+    {
+      "id": 98,
+      "name": "Morocco",
+      "iso": "MAR",
+      "cells": 1794,
+      "spawnCell": 701392
+    },
+    {
+      "id": 99,
+      "name": "Moldova",
+      "iso": "MDA",
+      "cells": 125,
+      "spawnCell": 498849
+    },
+    {
+      "id": 100,
+      "name": "Madagascar",
+      "iso": "MDG",
+      "cells": 1643,
+      "spawnCell": 1275145
+    },
+    {
+      "id": 101,
+      "name": "Mexico",
+      "iso": "MEX",
+      "cells": 5681,
+      "spawnCell": 768440
+    },
+    {
+      "id": 102,
+      "name": "Macedonia",
+      "iso": "MKD",
+      "cells": 86,
+      "spawnCell": 564347
+    },
+    {
+      "id": 103,
+      "name": "Mali",
+      "iso": "MLI",
+      "cells": 3391,
+      "spawnCell": 846827
+    },
+    {
+      "id": 104,
+      "name": "Myanmar",
+      "iso": "MMR",
+      "cells": 1914,
+      "spawnCell": 804388
+    },
+    {
+      "id": 105,
+      "name": "Montenegro",
+      "iso": "MNE",
+      "cells": 49,
+      "spawnCell": 549997
+    },
+    {
+      "id": 106,
+      "name": "Mongolia",
+      "iso": "MNG",
+      "cells": 5893,
+      "spawnCell": 503369
+    },
+    {
+      "id": 107,
+      "name": "Mozambique",
+      "iso": "MOZ",
+      "cells": 2231,
+      "spawnCell": 1248457
+    },
+    {
+      "id": 108,
+      "name": "Mauritania",
+      "iso": "MRT",
+      "cells": 2938,
+      "spawnCell": 814021
+    },
+    {
+      "id": 109,
+      "name": "Malawi",
+      "iso": "MWI",
+      "cells": 303,
+      "spawnCell": 1201346
+    },
+    {
+      "id": 110,
+      "name": "Malaysia",
+      "iso": "MYS",
+      "cells": 902,
+      "spawnCell": 1027696
+    },
+    {
+      "id": 111,
+      "name": "Namibia",
+      "iso": "NAM",
+      "cells": 2330,
+      "spawnCell": 1305697
+    },
+    {
+      "id": 112,
+      "name": "New Caledonia",
+      "iso": "NCL",
+      "cells": 66,
+      "spawnCell": 1296301
+    },
+    {
+      "id": 113,
+      "name": "Niger",
+      "iso": "NER",
+      "cells": 3259,
+      "spawnCell": 846901
+    },
+    {
+      "id": 114,
+      "name": "Nigeria",
+      "iso": "NGA",
+      "cells": 2408,
+      "spawnCell": 937005
+    },
+    {
+      "id": 115,
+      "name": "Nicaragua",
+      "iso": "NIC",
+      "cells": 345,
+      "spawnCell": 897564
+    },
+    {
+      "id": 116,
+      "name": "Netherlands",
+      "iso": "NLD",
+      "cells": 169,
+      "spawnCell": 439327
+    },
+    {
+      "id": 117,
+      "name": "Norway",
+      "iso": "NOR",
+      "cells": 2923,
+      "spawnCell": 253018
+    },
+    {
+      "id": 118,
+      "name": "Nepal",
+      "iso": "NPL",
+      "cells": 451,
+      "spawnCell": 720349
+    },
+    {
+      "id": 119,
+      "name": "New Zealand",
+      "iso": "NZL",
+      "cells": 970,
+      "spawnCell": 1533910
+    },
+    {
+      "id": 120,
+      "name": "Oman",
+      "iso": "OMN",
+      "cells": 868,
+      "spawnCell": 808255
+    },
+    {
+      "id": 121,
+      "name": "Pakistan",
+      "iso": "PAK",
+      "cells": 2643,
+      "spawnCell": 699786
+    },
+    {
+      "id": 122,
+      "name": "Panama",
+      "iso": "PAN",
+      "cells": 202,
+      "spawnCell": 948792
+    },
+    {
+      "id": 123,
+      "name": "Peru",
+      "iso": "PER",
+      "cells": 3499,
+      "spawnCell": 1155672
+    },
+    {
+      "id": 124,
+      "name": "Philippines",
+      "iso": "PHL",
+      "cells": 751,
+      "spawnCell": 915131
+    },
+    {
+      "id": 125,
+      "name": "Papua New Guinea",
+      "iso": "PNG",
+      "cells": 1241,
+      "spawnCell": 1124154
+    },
+    {
+      "id": 126,
+      "name": "Poland",
+      "iso": "POL",
+      "cells": 1320,
+      "spawnCell": 441453
+    },
+    {
+      "id": 127,
+      "name": "Puerto Rico",
+      "iso": "PRI",
+      "cells": 0,
+      "spawnCell": -1
+    },
+    {
+      "id": 128,
+      "name": "North Korea",
+      "iso": "PRK",
+      "cells": 432,
+      "spawnCell": 581331
+    },
+    {
+      "id": 129,
+      "name": "Portugal",
+      "iso": "PRT",
+      "cells": 315,
+      "spawnCell": 586706
+    },
+    {
+      "id": 130,
+      "name": "Paraguay",
+      "iso": "PRY",
+      "cells": 1149,
+      "spawnCell": 1319603
+    },
+    {
+      "id": 131,
+      "name": "Palestine",
+      "iso": "PSE",
+      "cells": 15,
+      "spawnCell": 677064
+    },
+    {
+      "id": 132,
+      "name": "Qatar",
+      "iso": "QAT",
+      "cells": 33,
+      "spawnCell": 752931
+    },
+    {
+      "id": 133,
+      "name": "Romania",
+      "iso": "ROU",
+      "cells": 892,
+      "spawnCell": 515213
+    },
+    {
+      "id": 134,
+      "name": "Russia",
+      "iso": "RUS",
+      "cells": 94984,
+      "spawnCell": 327223
+    },
+    {
+      "id": 135,
+      "name": "Rwanda",
+      "iso": "RWA",
+      "cells": 61,
+      "spawnCell": 1072298
+    },
+    {
+      "id": 136,
+      "name": "Saudi Arabia",
+      "iso": "SAU",
+      "cells": 5534,
+      "spawnCell": 767229
+    },
+    {
+      "id": 137,
+      "name": "Sudan",
+      "iso": "SDN",
+      "cells": 5057,
+      "spawnCell": 863401
+    },
+    {
+      "id": 138,
+      "name": "Senegal",
+      "iso": "SEN",
+      "cells": 527,
+      "spawnCell": 881581
+    },
+    {
+      "id": 139,
+      "name": "Solomon Is.",
+      "iso": "SLB",
+      "cells": 0,
+      "spawnCell": -1
+    },
+    {
+      "id": 140,
+      "name": "Sierra Leone",
+      "iso": "SLE",
+      "cells": 200,
+      "spawnCell": 949180
+    },
+    {
+      "id": 141,
+      "name": "El Salvador",
+      "iso": "SLV",
+      "cells": 57,
+      "spawnCell": 887302
+    },
+    {
+      "id": 142,
+      "name": "Somalia",
+      "iso": "SOM",
+      "cells": 1284,
+      "spawnCell": 992516
+    },
+    {
+      "id": 143,
+      "name": "Serbia",
+      "iso": "SRB",
+      "cells": 280,
+      "spawnCell": 533622
+    },
+    {
+      "id": 144,
+      "name": "S. Sudan",
+      "iso": "SSD",
+      "cells": 1650,
+      "spawnCell": 963755
+    },
+    {
+      "id": 145,
+      "name": "Suriname",
+      "iso": "SUR",
+      "cells": 381,
+      "spawnCell": 1000129
+    },
+    {
+      "id": 146,
+      "name": "Slovakia",
+      "iso": "SVK",
+      "cells": 191,
+      "spawnCell": 480367
+    },
+    {
+      "id": 147,
+      "name": "Slovenia",
+      "iso": "SVN",
+      "cells": 70,
+      "spawnCell": 511061
+    },
+    {
+      "id": 148,
+      "name": "Sweden",
+      "iso": "SWE",
+      "cells": 2577,
+      "spawnCell": 316510
+    },
+    {
+      "id": 149,
+      "name": "eSwatini",
+      "iso": "SWZ",
+      "cells": 52,
+      "spawnCell": 1356978
+    },
+    {
+      "id": 150,
+      "name": "Syria",
+      "iso": "SYR",
+      "cells": 590,
+      "spawnCell": 640219
+    },
+    {
+      "id": 151,
+      "name": "Chad",
+      "iso": "TCD",
+      "cells": 3477,
+      "spawnCell": 869481
+    },
+    {
+      "id": 152,
+      "name": "Togo",
+      "iso": "TGO",
+      "cells": 160,
+      "spawnCell": 949253
+    },
+    {
+      "id": 153,
+      "name": "Thailand",
+      "iso": "THA",
+      "cells": 1388,
+      "spawnCell": 874046
+    },
+    {
+      "id": 154,
+      "name": "Tajikistan",
+      "iso": "TJK",
+      "cells": 459,
+      "spawnCell": 599444
+    },
+    {
+      "id": 155,
+      "name": "Turkmenistan",
+      "iso": "TKM",
+      "cells": 1621,
+      "spawnCell": 593233
+    },
+    {
+      "id": 156,
+      "name": "Timor-Leste",
+      "iso": "TLS",
+      "cells": 39,
+      "spawnCell": 1150668
+    },
+    {
+      "id": 157,
+      "name": "Trinidad and Tobago",
+      "iso": "TTO",
+      "cells": 0,
+      "spawnCell": -1
+    },
+    {
+      "id": 158,
+      "name": "Tunisia",
+      "iso": "TUN",
+      "cells": 492,
+      "spawnCell": 650294
+    },
+    {
+      "id": 159,
+      "name": "Turkey",
+      "iso": "TUR",
+      "cells": 2691,
+      "spawnCell": 593095
+    },
+    {
+      "id": 160,
+      "name": "Taiwan",
+      "iso": "TWN",
+      "cells": 96,
+      "spawnCell": 771760
+    },
+    {
+      "id": 161,
+      "name": "Tanzania",
+      "iso": "TZA",
+      "cells": 2467,
+      "spawnCell": 1121477
+    },
+    {
+      "id": 162,
+      "name": "Uganda",
+      "iso": "UGA",
+      "cells": 657,
+      "spawnCell": 1033400
+    },
+    {
+      "id": 163,
+      "name": "Ukraine",
+      "iso": "UKR",
+      "cells": 2276,
+      "spawnCell": 476337
+    },
+    {
+      "id": 164,
+      "name": "Uruguay",
+      "iso": "URY",
+      "cells": 551,
+      "spawnCell": 1430209
+    },
+    {
+      "id": 165,
+      "name": "United States of America",
+      "iso": "USA",
+      "cells": 35605,
+      "spawnCell": 514428
+    },
+    {
+      "id": 166,
+      "name": "Uzbekistan",
+      "iso": "UZB",
+      "cells": 1620,
+      "spawnCell": 562535
+    },
+    {
+      "id": 167,
+      "name": "Venezuela",
+      "iso": "VEN",
+      "cells": 2417,
+      "spawnCell": 965255
+    },
+    {
+      "id": 168,
+      "name": "Vietnam",
+      "iso": "VNM",
+      "cells": 924,
+      "spawnCell": 853597
+    },
+    {
+      "id": 169,
+      "name": "Vanuatu",
+      "iso": "VUT",
+      "cells": 0,
+      "spawnCell": -1
+    },
+    {
+      "id": 170,
+      "name": "Kosovo",
+      "iso": "XKX",
+      "cells": 41,
+      "spawnCell": 552054
+    },
+    {
+      "id": 171,
+      "name": "N. Cyprus",
+      "iso": "XNC",
+      "cells": 10,
+      "spawnCell": 638142
+    },
+    {
+      "id": 172,
+      "name": "Somaliland",
+      "iso": "XSL",
+      "cells": 440,
+      "spawnCell": 935174
+    },
+    {
+      "id": 173,
+      "name": "Yemen",
+      "iso": "YEM",
+      "cells": 1247,
+      "spawnCell": 863502
+    },
+    {
+      "id": 174,
+      "name": "South Africa",
+      "iso": "ZAF",
+      "cells": 3652,
+      "spawnCell": 1385614
+    },
+    {
+      "id": 175,
+      "name": "Zambia",
+      "iso": "ZMB",
+      "cells": 2030,
+      "spawnCell": 1205405
+    },
+    {
+      "id": 176,
+      "name": "Zimbabwe",
+      "iso": "ZWE",
+      "cells": 1046,
+      "spawnCell": 1268905
+    }
+  ]
+}
