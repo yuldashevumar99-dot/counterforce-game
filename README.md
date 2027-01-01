@@ -2,9 +2,9 @@
 
 A strategy game where you don't lose because you're weak. You lose because you run out of interceptors.
 
-**[Play it in your browser](https://yuldashevumar99-dot.github.io/counterforce-game/)**. No account, no install, no ads.
+**[Play it in your browser](https://umar-yuldoshev.github.io/counterforce-game/)**. No account, no install, no ads.
 
-[![Forty cheap drones empty an air defence. Then the missiles go through.](docs/strike.gif)](https://yuldashevumar99-dot.github.io/counterforce-game/)
+[![Forty cheap drones empty an air defence. Then the missiles go through.](docs/strike.gif)](https://umar-yuldoshev.github.io/counterforce-game/)
 
 A drone costs $12,000 in this game. Stopping it costs the enemy an interceptor. Send enough drones and the best air defence on the map becomes a very expensive truck.
 

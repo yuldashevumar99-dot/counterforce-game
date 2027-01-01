@@ -3,10 +3,10 @@
   "version": "0.2.0",
   "private": true,
   "description": "A strategy game where you lose because you run out of interceptors",
-  "homepage": "https://yuldashevumar99-dot.github.io/counterforce-game/",
+  "homepage": "https://umar-yuldoshev.github.io/counterforce-game/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/yuldashevumar99-dot/counterforce-game.git"
+    "url": "git+https://github.com/UMAR-YULDOSHEV/counterforce-game.git"
   },
   "author": "Umar Yuldoshev",
   "type": "module",
